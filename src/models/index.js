@@ -24,7 +24,6 @@ db.Product = require("./product")(sequelize, DataTypes);
 db.Ticket = require("./ticket")(sequelize, DataTypes);
 db.TicketItem = require("./ticketItem")(sequelize, DataTypes);
 
-// Ejecutar asociaciones
 Object.values(db).forEach((model) => {
   if (model.associate) model.associate(db);
 });
